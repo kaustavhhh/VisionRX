@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "7f1a3c2e-8b4d-4e6f-9a5c-1d2e3f4a5b6c",
+  "alias": "PricingWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsTab", "TeamsPersonalApp"],
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Other" },
+    "title": { "default": "Plans Pricing" },
+    "description": { "default": "Displays pricing plans from a SharePoint list" },
+    "officeFabricIconFontName": "Money",
+    "properties": {
+      "listTitle": "Plans  Pricing",
+      "title": "Plans Pricing"
+    }
+  }]
+}

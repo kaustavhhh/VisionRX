@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "samples-client-side-solution",
+    "id": "b2edd18f-9034-438a-bde1-24b9fa0dbb81",
+    "version": "1.0.2.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "KBS",
+      "websiteUrl": "https://contoso.com",
+      "privacyUrl": "https://contoso.com/privacy",
+      "termsOfUseUrl": "https://contoso.com/terms",
+      "mpnId": ""
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "KBS FAQ, Pricing, and Referral web parts"
+      },
+      "longDescription": {
+        "default": "Displays FAQ, pricing, and referral information from SharePoint in SharePoint and Teams."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    }
+  },
+  "paths": {
+    "zippedPackage": "solution/visionrx-faq-webpart.sppkg"
+  }
+}

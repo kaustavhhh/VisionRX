@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "a3b4c5d6-e7f8-4a9b-8c1d-2e3f4a5b6c7d",
+  "alias": "ReferralWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsTab", "TeamsPersonalApp"],
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Other" },
+    "title": { "default": "Referrals" },
+    "description": { "default": "Displays referral records from a SharePoint list" },
+    "officeFabricIconFontName": "People",
+    "properties": {
+      "listTitle": "Referrals",
+      "title": "Referrals"
+    }
+  }]
+}

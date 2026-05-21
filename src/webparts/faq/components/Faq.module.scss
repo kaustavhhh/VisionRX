@@ -1,0 +1,23 @@
+.faq {
+  padding: 16px;
+
+  .loading,
+  .empty {
+    padding: 16px;
+    text-align: center;
+    color: #666;
+  }
+
+  .error {
+    padding: 12px 16px;
+    color: #a80000;
+    background: #fde7e9;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+
+  .accordionItem {
+    margin-bottom: 4px;
+  }
+}
+

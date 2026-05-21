@@ -1,0 +1,79 @@
+.referral {
+  padding: 16px;
+
+  .loading,
+  .empty {
+    padding: 16px;
+    text-align: center;
+    color: #666;
+  }
+
+  .error {
+    padding: 12px 16px;
+    color: #a80000;
+    background: #fde7e9;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+
+  .tableWrapper {
+    overflow-x: auto;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+
+    th,
+    td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid #e1e1e1;
+    }
+
+    th {
+      background: #f3f2f1;
+      font-weight: 600;
+      color: #323130;
+      white-space: nowrap;
+    }
+
+    tr:hover td {
+      background: #f9f9f9;
+    }
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .statusPending {
+    background: #fff4ce;
+    color: #8a6d3b;
+  }
+
+  .statusCompleted {
+    background: #dff6dd;
+    color: #107c10;
+  }
+
+  .statusDeclined {
+    background: #fde7e9;
+    color: #a80000;
+  }
+
+  .paid {
+    color: #107c10;
+    font-weight: 600;
+  }
+
+  .unpaid {
+    color: #a80000;
+  }
+}
